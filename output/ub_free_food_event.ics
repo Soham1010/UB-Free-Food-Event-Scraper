@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UB Free Food Scraper//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+SUMMARY:🍕 AR Hot Beverage Hour
+DTSTART;TZID=EST:20260225T140000
+DTEND;TZID=EST:20260225T153000
+UID:ub-freefood-11888631@buffalo.edu
+DESCRIPTION:Come join Accessibility Resources every Wednesday from 2-4pm f
+ or coffee or tea\, light refreshments\, games\, coloring books\, and more 
+ to unwind from the week!\nPerks\nFree Food\nRSVP to Event\nSIGN IN TO RSVP
+ \nHost Organization\nA\nAccessibility Resources\nOther events hosted by Ac
+ cessibility Resources\nAccessibility Resources Lunch and Learn\nTuesday\, 
+ February 24 at 12:00PM EST\nStudent Union 235\nHosted by 2 organizations\n
+ Group Quiet Study: Tuesdays\nTuesday\, February 24 at 1:00PM EST\nOnline\n
+ A\nAc\n\nOrganized by: Accessibility Resources\n\nDetails: https://buffalo
+ .campuslabs.com/engage/event/11888631\n\n🍕 This event has FREE FOOD!\nG
+ enerated by UB Free Food Scraper
+LOCATION:SU 306
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🍕 Free food in 30 min: AR Hot Beverage Hour
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
